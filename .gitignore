@@ -1,5 +1,6 @@
-# Module Spec git 與 Module Impl git 各自獨立版本控制
+# Module Spec git、Module Design git 與 Module Impl git 各自獨立版本控制
 /no3_product_specs/
+/no4_product_designs/
 /no5_product_development/
 
 # macOS
