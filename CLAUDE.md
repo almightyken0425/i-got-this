@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-本 repo 為 IGotThis 產品的頂層 **Product git**。本產品為多產品開發團隊的 web 工單系統，定位先自用後商品化，目前規劃完成、實作未啟動。
+本 repo 為 IGotThis 產品的頂層 **Product git**。本產品為多產品開發團隊的 web 工單系統，定位先自用後商品化，目前 spec 齊備、design 與 impl 屬骨架階段。
 
 ## 多層 git 結構
 
@@ -10,18 +10,25 @@
 - **Module Spec git：**
     - `no3_product_specs/no1_issue_system/`
     - 承載工單系統的 Model、View、Logic 三層規格
-    - 內部設計定案（工單資料模型、權限模型、工作日曆、檢視層盤點）位於 KnowledgeVault，待 spec 化遷入
+    - 內容由 KnowledgeVault 四份內部設計定案 spec 化而來，定案原檔原地保留作歷史紀錄
     - 由頂層 `.gitignore` 排除，本 git 不追蹤其內容
+- **Module Design git：**
+    - `no4_product_designs/no1_issue_system/`
+    - 承載 token、元件與畫面的視覺定案，經 layers_add 補開
+    - 骨架階段，design 工件未產出
+    - 由頂層 `.gitignore` 排除
 - **Module Impl git：**
-    - `no5_product_development/no1_issue_system/` 目錄已預留
-    - repo 待建，實作啟動時依 remote 命名模板建立
+    - `no5_product_development/no1_issue_system/`
+    - 骨架階段，實作未動工
+    - 技術棧決策：Node 加 TypeScript、PostgreSQL、單體伺服器、自帶帳密認證、全面 TDD
+    - 由頂層 `.gitignore` 排除
 
 ## 當前 module 註冊
 
 - `no1_issue_system`
     - Spec git：`no3_product_specs/no1_issue_system/`
-    - Impl git：尚無，目錄預留、repo 待建
-    - Design git：無，app_basic 形態不含 design 層
+    - Design git：`no4_product_designs/no1_issue_system/`，骨架
+    - Impl git：`no5_product_development/no1_issue_system/`，骨架
 
 完整權威配對表由 `decision_framework_router` skill 的 `products_registry.md` 維護。
 
@@ -35,6 +42,7 @@
     - `no2_product_map/no1_module_analysis.md` — 功能區塊分析，十四區塊
     - `no3_dev_roadmap/no1_development_roadmap.md` — 開發路線圖，四波次
 - `no3_product_specs/` — Module Spec git 容器
+- `no4_product_designs/` — Module Design git 容器
 - `no5_product_development/` — Module Impl git 容器
 - 專案管理位於 ai-company 根 git 的 `project/IGotThis/`
 
