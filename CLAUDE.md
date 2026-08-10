@@ -1,6 +1,10 @@
 # CLAUDE.md
 
-本 repo 為 IGotThis 產品的頂層 **Product git**。本產品為多產品開發團隊的 web 工單系統，定位先自用後商品化，目前 spec 齊備、design 與 impl 屬骨架階段。
+- 本 repo 為 IGotThis 產品的頂層 Product git
+- 本產品為多產品開發團隊的 web 工單系統，定位先自用後商品化
+- spec 齊備
+- design 已完成標準定案、元件庫與 MVP 三畫面工件
+- impl 已完成地基層與多數引擎層，應用層局部完成
 
 ## 多層 git 結構
 
@@ -15,11 +19,13 @@
 - **Module Design git：**
     - `no4_product_designs/no1_issue_system/`
     - 承載 token、元件與畫面的視覺定案，經 layers_add 補開
-    - 骨架階段，design 工件未產出
+    - 已完成設計標準定案、元件庫與 MVP 三畫面加應用外殼工件
     - 由頂層 `.gitignore` 排除
 - **Module Impl git：**
     - `no5_product_development/no1_issue_system/`
-    - 骨架階段，實作未動工
+    - 已完成地基層與多數引擎層
+    - changelog_engine 與 workflow_engine 只有儲存與定義層，執行邏輯待補
+    - 應用層局部完成
     - 技術棧決策：Node 加 TypeScript、PostgreSQL、單體伺服器、自帶帳密認證、全面 TDD
     - 由頂層 `.gitignore` 排除
 
@@ -27,8 +33,8 @@
 
 - `no1_issue_system`
     - Spec git：`no3_product_specs/no1_issue_system/`
-    - Design git：`no4_product_designs/no1_issue_system/`，骨架
-    - Impl git：`no5_product_development/no1_issue_system/`，骨架
+    - Design git：`no4_product_designs/no1_issue_system/`
+    - Impl git：`no5_product_development/no1_issue_system/`
 
 完整權威配對表由 `decision_framework_router` skill 的 `products_registry.md` 維護。
 
