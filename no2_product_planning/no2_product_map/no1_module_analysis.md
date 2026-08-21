@@ -7,7 +7,7 @@
 - 標示含金量優先層級與依賴關係
 - 優先層級為含金量相對比較，非交付順序
 - 交付順序與商業邊界由開發 Roadmap 承載
-- 除 license_service 外，區塊皆落在單一 module `no1_issue_system`
+- 區塊皆落在單一 module `no1_issue_system`
 
 ---
 
@@ -27,8 +27,6 @@
 | permission_system | Role 與等級授權 | Q-06 | account_system、container_core | 中 |
 | view_layer | 檢視層形態 | Q-01、Q-02、Q-06 | 引擎層全部 | 高 |
 | web_shell | 前端外殼與維護介面 | Q-01、Q-05 | view_layer 與地基、引擎各區塊 | 中 |
-| deployment_seam | 部署形態旗標 | Q-07 | container_core | 低 |
-| license_service | 授權簽發與驗證 | Q-07 | 無 | 低 |
 
 ---
 
@@ -211,36 +209,6 @@
 
 ---
 
-## deployment_seam 部署形態旗標
-
-- **職責:**
-    - 區分雲端多 Company 與自架單 Company
-    - 旗標控制註冊、計費、授權驗證的啟用
-- **輸入:**
-    - 部署設定
-- **輸出:**
-    - 模式相依功能的開關狀態
-- **複雜度:**
-    - 低，旗標為模式開關、無業務邏輯
-
----
-
-## license_service 授權服務
-
-- **職責:**
-    - 金鑰簽發、啟動驗證、週期續驗
-- **輸入:**
-    - 自架 instance 的驗證請求
-- **輸出:**
-    - 授權有效性與寬限狀態
-- **複雜度:**
-    - 中，屬雲端側獨立元件
-- **歸屬:**
-    - 具獨立 module 候選資格
-    - 冊立時點由開發 Roadmap 承載
-
----
-
 ## 依賴分層
 
 - **地基層:**
@@ -251,8 +219,6 @@
     - changelog_engine、issue_numbering、permission_system
 - **應用層:**
     - view_layer、web_shell
-- **部署層:**
-    - deployment_seam、license_service
 - 上層依賴下層
 - 層內先後依區塊總覽的依賴欄
 - 交付順序由開發 Roadmap 承載
