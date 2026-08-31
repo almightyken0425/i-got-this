@@ -67,5 +67,5 @@
 ## 與後續文件的銜接
 
 - 本層產出為論證用 thesis
-- 授權條款細節與官網內容由 `no2_landing_site` module 承載
+- 授權條款細節與官網內容由 `no2_official_website` module 承載
 - 首個交付範疇由開發 Roadmap 界定
