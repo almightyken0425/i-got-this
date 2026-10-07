@@ -2,7 +2,7 @@
 
 - 本 repo 是 IGotThis 的 Product git
 - 產品是 web 工單系統
-- 定位為先自用後商品化
+- 定位為先穩定自用，再交付他人免費自架
 - Spec 已齊備
 - Design 已完成 MVP 工件
 - Impl 已完成多數基礎能力
@@ -25,7 +25,7 @@
   - 承載商業可行性
 - `no2_product_planning/`
   - 承載需求 Q-01 至 Q-07
-  - 承載十四個功能區塊
+  - 承載功能區塊與依賴
   - 承載四波次路線圖
 - `no3_product_specs/`
   - 承載獨立 Module Spec git
@@ -44,8 +44,8 @@
 - 架構為單體伺服器
 - 認證為自帶帳密
 - 開發方法為全面 TDD
-- changelog engine 執行邏輯待補
-- workflow engine 執行邏輯待補
+- changelog 的寫入與查閱已接上，歷史時點重建留待自用深化
+- workflow 的後端轉換驗證與管理畫面已接上
 - 應用層目前局部完成
 
 ---
