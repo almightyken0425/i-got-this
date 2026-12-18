@@ -2,18 +2,15 @@
 
 - 本 repo 是 IGotThis 的 Product git
 - 產品是 web 工單系統
-- 定位為先自用後商品化
-- Spec 已齊備
-- Design 已完成 MVP 工件
-- Impl 已完成多數基礎能力
+- [商業模式](no1_product_initiation/no3_business_model.md)決定免費自架與自願捐款的範圍。版本取捨見[開發路線圖](no2_product_planning/no3_dev_roadmap/no1_development_roadmap.md)。
 
 ## 多層 git 結構
 
 - Product git 承載提案與規劃層
 - Spec git 位於 `no3_product_specs/no1_issue_system/`
 - Design git 位於 `no4_product_designs/no1_issue_system/`
-- Impl git 位於 `no5_product_development/no1_issue_system/`
-- Module 配對以 `product-scope` 的註冊表為準
+- 工單系統與官網實作分別位於 `no5_product_development/no1_issue_system/` 與 `no5_product_development/no2_official_website/`。
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
@@ -26,7 +23,7 @@
 - `no2_product_planning/`
   - 承載需求 Q-01 至 Q-07
   - 承載十四個功能區塊
-  - 承載四波次路線圖
+  - 承載自用波次與自架交付範圍，歷史提案另列。
 - `no3_product_specs/`
   - 承載獨立 Module Spec git
 - `no4_product_designs/`
@@ -34,19 +31,6 @@
 - `no5_product_development/`
   - 承載獨立 Module Impl git
 - 專案管理位於工作區根層
-
----
-
-## 實作狀態
-
-- 技術棧為 Node 與 TypeScript
-- 資料庫為 PostgreSQL
-- 架構為單體伺服器
-- 認證為自帶帳密
-- 開發方法為全面 TDD
-- changelog engine 執行邏輯待補
-- workflow engine 執行邏輯待補
-- 應用層目前局部完成
 
 ---
 

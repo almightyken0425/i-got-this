@@ -94,4 +94,4 @@
 - **協作地基:**
     - 結構化容器與關聯天然可機器讀取
     - 朝向供人與 agent 共讀的工作記憶
-    - 對外介面屬商品化階段
+    - 對外介面列為後續構想，交付範圍依[開發路線圖](../no2_product_planning/no3_dev_roadmap/no1_development_roadmap.md)確認。
